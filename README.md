@@ -139,4 +139,139 @@ Tem uma ideia de skill? Veja [como criar uma skill](skills/README.md) e abra um 
 
 O DIO Agent foi criado para acompanhar você nos Bootcamps e Formações da DIO. A ideia é simples: aprender na era da IA fica mais fácil quando você tem um mentor disponível a qualquer hora.
 
+---
+
+# 🛡️ GuardAI: Agente Inteligente de Cibersegurança
+
+## 📌 Sobre o Projeto
+
+Este projeto foi desenvolvido como parte do Bootcamp Santander Cibersegurança da DIO.
+
+O objetivo foi especializar o DIO Agent para auxiliar na identificação de vulnerabilidades, avaliação de riscos e recomendação de medidas de segurança.
+
+A especialização foi realizada por meio de arquivos Markdown, sem necessidade de treinar um modelo de inteligência artificial.
+
+## 🎯 Objetivos
+
+- Especializar um agente de IA em cibersegurança.
+- Criar uma habilidade de análise de vulnerabilidades.
+- Adicionar conhecimentos sobre segurança da informação.
+- Personalizar o comportamento do agente.
+- Documentar medidas de prevenção e correção.
+
+## 🛠️ Tecnologias
+
+- Inteligência Artificial
+- Markdown
+- GitHub
+- DIO Agent
+- Hermes (ambiente de execução indicado no desafio)
+
+## 📂 Arquivos Criados e Modificados
+
+### Arquivos criados
+
+**1. `skills/vulnerability-analysis/SKILL.md`**
+
+Define o processo utilizado pelo agente para analisar vulnerabilidades e recomendar correções.
+
+**2. `skills/vulnerability-analysis/README.md`**
+
+Documenta o funcionamento da habilidade de cibersegurança.
+
+**3. `agent/knowledge/security-basics.md`**
+
+Apresenta conceitos de vulnerabilidade, ameaça, risco, confidencialidade, integridade e disponibilidade.
+
+### Arquivos modificados
+
+**4. `agent/persona.md`**
+
+Adiciona orientações para que o agente atue como assistente educacional de cibersegurança.
+
+**5. `AGENTS.md`**
+
+Registra a nova habilidade de análise de vulnerabilidades.
+
+## 🔎 Como o GuardAI Deve Funcionar
+
+O agente foi configurado para seguir estas etapas:
+
+1. Compreender o contexto apresentado.
+2. Identificar possíveis vulnerabilidades.
+3. Avaliar impacto e probabilidade.
+4. Classificar a severidade.
+5. Recomendar correções.
+6. Orientar a validação das medidas de segurança.
+
+## 💻 Como Executar o Agente
+
+O projeto utiliza o DIO Agent como base.
+
+Para executar o agente, é necessário:
+
+1. Instalar um ambiente compatível com o padrão AGENTS.md, como o Hermes.
+2. Baixar ou clonar este repositório.
+3. Abrir um terminal na pasta principal do projeto.
+4. Iniciar o agente conforme a documentação do ambiente escolhido.
+5. Solicitar uma análise de vulnerabilidade em um laboratório autorizado.
+
+O arquivo `AGENTS.md` contém as instruções gerais, enquanto o arquivo `SKILL.md` define o processo de análise.
+
+## 🛡️ Melhoria Implementada
+
+A principal melhoria foi a criação da habilidade `vulnerability-analysis`.
+
+Ela permite orientar o agente a estruturar análises defensivas, considerando:
+
+- Identificação de vulnerabilidades.
+- Avaliação de riscos.
+- Classificação de severidade.
+- Recomendações de correção.
+- Boas práticas de segurança.
+
+## 🧪 Exemplo de Teste Planejado
+
+**Pergunta sugerida:**
+
+"Tenho uma aplicação de laboratório que utiliza consultas SQL construídas diretamente com entradas do usuário. Quais são os riscos?"
+
+**Comportamento esperado:**
+
+O agente deverá:
+
+1. Solicitar informações sobre o ambiente.
+2. Identificar o risco de SQL Injection.
+3. Explicar possíveis consequências.
+4. Recomendar consultas parametrizadas.
+5. Orientar como validar a correção.
+
+## 📊 Resultados
+
+Foram criados e atualizados os arquivos necessários para documentar a especialização do DIO Agent em cibersegurança.
+
+A habilidade de análise de vulnerabilidades foi registrada na configuração do agente.
+
+Até o momento, não foram realizados testes de execução com o Hermes.
+
+Portanto, os comportamentos apresentados representam o funcionamento esperado, e não resultados de testes práticos.
+
+## 📚 Conclusão
+
+O projeto permitiu compreender como agentes de inteligência artificial podem ser especializados utilizando arquivos de instruções e conhecimento.
+
+A criação do GuardAI demonstra uma aplicação educacional da inteligência artificial na análise defensiva de vulnerabilidades.
+
+A experiência também reforça a importância de documentar processos de segurança e desenvolver soluções responsáveis.
+
+## 📖 Referências
+
+- *Um link potencialmente inseguro foi removido*
+- *Um link potencialmente inseguro foi removido*
+- *Um link potencialmente inseguro foi removido*
+
+---
+
+**Projeto educacional desenvolvido para o Bootcamp Santander Cibersegurança da DIO.**
+
 Bons estudos, e vem com a gente. 🚀
